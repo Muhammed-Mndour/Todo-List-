@@ -111,7 +111,6 @@ A short, clean list you can reuse in job applications or personal notes:
 * FastAPI middleware and dependency injection patterns
 * CORS and `Origin` header handling
 * HTTP headers and their importance in request context
-* Pydantic & `mypy` usage for DTOs and typing
 * FastAPI dependencies including class-based and yield-style dependencies
 * Session & engine patterns for DB access and transaction management
 * Writing a reusable Session wrapper (see `libutil/db_session.py`)
