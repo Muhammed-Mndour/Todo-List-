@@ -1,9 +1,6 @@
 # ToDoList API
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/Muhammed-Mndour/bolierplate)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
-
-A clean, production-minded FastAPI **ToDoList**  implementing categories, tasks, priorities and statuses with a small, testable architecture.
+A clean, FastAPI **ToDoList**  implementing categories, tasks, priorities and statuses with a small, testable architecture.
 
 ![Swagger UI Screenshot](docs/swagger.png)
 
